@@ -20,6 +20,7 @@ app.use(express.urlencoded({ extended: true }));
 // Routes
 app.use('/api/auth', require('./routes/auth'));
 app.use('/api/user-auth', require('./routes/userAuth'));
+app.use('/api/users', require('./routes/users'));
 app.use('/api/products', require('./routes/products'));
 app.use('/api/imagekit', require('./routes/imagekit'));
 app.use('/api/banners', require('./routes/banners'));
@@ -35,6 +36,7 @@ app.get('/', (req, res) => {
       products: '/api/products',
       auth: '/api/auth',
       userAuth: '/api/user-auth',
+      users: '/api/users',
       imagekit: '/api/imagekit',
       imagekitAuth: '/api/imagekit/auth',
       uploadImage: '/api/imagekit/upload'
